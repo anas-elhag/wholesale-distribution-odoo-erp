@@ -126,7 +126,7 @@
       "expected": "Posted vendor bill, linked cash payment, zero residual"
     },
     {
-      "id": "TC-P10",
+      "id": "TC-P09",
       "status": "PASS",
       "actual": {
         "LAP-001": 0.0,
@@ -856,5 +856,6 @@
       "cost": 18.0,
       "vendor": "Vertex Accessories Wholesale"
     }
-  ]
+  ],
+  "record_note": "Test ID TC-P10 was renamed to TC-P09 for catalog consistency after execution. All recorded results are unchanged. Original record: execution_original.json."
 }

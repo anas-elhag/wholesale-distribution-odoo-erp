@@ -7,5 +7,5 @@ TC-P05,R04,Validate receipts,20 Laptop; 50 Keyboard; 60 Mouse on hand,PASS
 TC-P06,R04/R05,Post bills and register cash payments,PO and bill amounts match; payment recorded; residual 0; total USD 12276,PASS
 TC-P07,R06,Reconcile all stock,Opening + receipts - deliveries + other net equals actual; all differences 0,PASS
 TC-P08,R05,Partial laptop receipt,12 received; 5 backordered; 12 billable; stock 15,PASS
-TC-P10,R03,Review rules and forecast after completion,Three rules retained; no further suggested quantity,PASS
+TC-P09,R03,Review rules and forecast after completion,Three rules retained; no further suggested quantity,PASS
 UAT-01,R07,User demonstration,Operator demonstrates RFQ receipt bill payment and reconciliation,NOT RUN — independent UAT

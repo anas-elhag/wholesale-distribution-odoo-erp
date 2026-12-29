@@ -173,7 +173,7 @@ snap('final',all_products)
 E.flush_all(); E.invalidate_all()
 rules=E['stock.warehouse.orderpoint'].search([('product_id','in',all_products.ids),('location_id','=',location.id)])
 rules._compute_qty_to_order_computed()
-check('TC-P10',len(rules)==3 and all(same(r.qty_to_order,0) for r in rules),{r.product_id.default_code:r.qty_to_order for r in rules},'All three replenishment rules satisfied')
+check('TC-P09',len(rules)==3 and all(same(r.qty_to_order,0) for r in rules),{r.product_id.default_code:r.qty_to_order for r in rules},'All three replenishment rules satisfied')
 # Independently reconcile actual done stock moves into/out of main warehouse.
 recon=[]
 for row in rows:

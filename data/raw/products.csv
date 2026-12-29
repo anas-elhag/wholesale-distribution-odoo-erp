@@ -1,0 +1,12 @@
+sku,name,vendor_ref,unit_cost,sale_price,opening_qty,min_qty,max_qty
+lap-001, Laptop ,V001,650,800,3,5,20
+KEY-001,Keyboard,V002,18,30,5,10,50
+MOU-001, Mouse ,V002,8,15,8,15,60
+MON-001,Monitor,V001,110,150,12,0,0
+HDP-001,Headphones,V002,24,40,15,0,0
+USB-001, USB-C Hub ,V002,21,35,9,0,0
+SSD-001,External SSD,V001,55,85,11,0,0
+RTR-001,Wi-Fi Router,V003,32,55,10,0,0
+CBL-001,Ethernet Cable,V003,3,7,40,0,0
+KEY-002,Compact Keyboard,V002,18,30,7,0,0
+key-001, Keyboard ,V002,18,30,5,10,50

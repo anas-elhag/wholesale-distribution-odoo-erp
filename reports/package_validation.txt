@@ -1,0 +1,14 @@
+test_import_mapping (__main__.PackageTests.test_import_mapping) ... ok
+test_no_shared_passwords (__main__.PackageTests.test_no_shared_passwords) ... ok
+test_python_syntax (__main__.PackageTests.test_python_syntax) ... ok
+test_rules (__main__.PackageTests.test_rules) ... ok
+test_stock_baseline (__main__.PackageTests.test_stock_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.616s
+
+OK
+
+Compose YAML parsed successfully.
+Both PDF files have matching DOCX source files.
+No actual Odoo runtime available for this package check.

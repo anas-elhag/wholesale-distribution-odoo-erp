@@ -1,0 +1,11 @@
+id,partner_id/id,product_tmpl_id/id,price,delay,min_qty
+__import__.wd_si_lap_001,__import__.wd_v001,__import__.wd_lap_001,650,3,1
+__import__.wd_si_key_001,__import__.wd_v002,__import__.wd_key_001,18,2,1
+__import__.wd_si_mou_001,__import__.wd_v002,__import__.wd_mou_001,8,2,1
+__import__.wd_si_mon_001,__import__.wd_v001,__import__.wd_mon_001,110,3,1
+__import__.wd_si_hdp_001,__import__.wd_v002,__import__.wd_hdp_001,24,2,1
+__import__.wd_si_usb_001,__import__.wd_v002,__import__.wd_usb_001,21,2,1
+__import__.wd_si_ssd_001,__import__.wd_v001,__import__.wd_ssd_001,55,3,1
+__import__.wd_si_rtr_001,__import__.wd_v003,__import__.wd_rtr_001,32,4,1
+__import__.wd_si_cbl_001,__import__.wd_v003,__import__.wd_cbl_001,3,4,1
+__import__.wd_si_key_002,__import__.wd_v002,__import__.wd_key_002,18,2,1

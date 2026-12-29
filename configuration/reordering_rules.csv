@@ -1,0 +1,4 @@
+sku,location,trigger,route,min_qty,max_qty
+LAP-001,Main Warehouse/Stock,Manual,Buy,5,20
+KEY-001,Main Warehouse/Stock,Manual,Buy,10,50
+MOU-001,Main Warehouse/Stock,Manual,Buy,15,60

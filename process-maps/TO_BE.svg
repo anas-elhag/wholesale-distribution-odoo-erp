@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<rect width="1000" height="700" fill="#F4F7FA"/>
+<text x="55" y="55" font-family="sans-serif" font-size="28" font-weight="bold" fill="#142D43">TO-BE | Integrated Odoo P2P</text>
+<rect x="95" y="85" width="810" height="64" rx="9" fill="white" stroke="#44768A" stroke-width="2"/>
+<text x="125" y="125" font-family="sans-serif" font-size="23" fill="#142D43">01  Validated product &amp; vendor master</text>
+<path d="M500 150v24m-8 -9 8 9 8 -9" stroke="#44768A" stroke-width="2" fill="none"/>
+<rect x="95" y="180" width="810" height="64" rx="9" fill="white" stroke="#44768A" stroke-width="2"/>
+<text x="125" y="220" font-family="sans-serif" font-size="23" fill="#142D43">02  Forecast / Min-Max proposal</text>
+<path d="M500 245v24m-8 -9 8 9 8 -9" stroke="#44768A" stroke-width="2" fill="none"/>
+<rect x="95" y="275" width="810" height="64" rx="9" fill="white" stroke="#44768A" stroke-width="2"/>
+<text x="125" y="315" font-family="sans-serif" font-size="23" fill="#142D43">03  RFQ → confirmed purchase order</text>
+<path d="M500 340v24m-8 -9 8 9 8 -9" stroke="#44768A" stroke-width="2" fill="none"/>
+<rect x="95" y="370" width="810" height="64" rx="9" fill="white" stroke="#44768A" stroke-width="2"/>
+<text x="125" y="410" font-family="sans-serif" font-size="23" fill="#142D43">04  Receipt / partial receipt backorder</text>
+<path d="M500 435v24m-8 -9 8 9 8 -9" stroke="#44768A" stroke-width="2" fill="none"/>
+<rect x="95" y="465" width="810" height="64" rx="9" fill="white" stroke="#44768A" stroke-width="2"/>
+<text x="125" y="505" font-family="sans-serif" font-size="23" fill="#142D43">05  Vendor bill on received quantities</text>
+<path d="M500 530v24m-8 -9 8 9 8 -9" stroke="#44768A" stroke-width="2" fill="none"/>
+<rect x="95" y="560" width="810" height="64" rx="9" fill="white" stroke="#44768A" stroke-width="2"/>
+<text x="125" y="600" font-family="sans-serif" font-size="23" fill="#142D43">06  Simulated payment &amp; reconciliation</text>
+</svg>

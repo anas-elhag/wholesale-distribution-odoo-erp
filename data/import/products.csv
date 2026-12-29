@@ -1,0 +1,11 @@
+id,name,default_code,list_price,standard_price
+__import__.wd_lap_001,Laptop,LAP-001,800,650
+__import__.wd_key_001,Keyboard,KEY-001,30,18
+__import__.wd_mou_001,Mouse,MOU-001,15,8
+__import__.wd_mon_001,Monitor,MON-001,150,110
+__import__.wd_hdp_001,Headphones,HDP-001,40,24
+__import__.wd_usb_001,USB-C Hub,USB-001,35,21
+__import__.wd_ssd_001,External SSD,SSD-001,85,55
+__import__.wd_rtr_001,Wi-Fi Router,RTR-001,55,32
+__import__.wd_cbl_001,Ethernet Cable,CBL-001,7,3
+__import__.wd_key_002,Compact Keyboard,KEY-002,30,18

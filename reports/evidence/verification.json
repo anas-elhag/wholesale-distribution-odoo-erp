@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-12-29T07:32:22.666260+00:00",
+  "odoo_version": "19.0-20261223",
+  "checks": {
+    "stock_matches": true,
+    "all_po_confirmed": true,
+    "all_receipts_done": true,
+    "one_bill_per_po": true,
+    "bills_posted_and_zero_residual": true,
+    "total_usd": true,
+    "rules_retained": true,
+    "purchase_quantities": true
+  },
+  "stock": [
+    {
+      "sku": "LAP-001",
+      "actual": 20.0,
+      "difference": 0.0,
+      "expected": 20.0
+    },
+    {
+      "sku": "KEY-001",
+      "actual": 50.0,
+      "difference": 0.0,
+      "expected": 50.0
+    },
+    {
+      "sku": "MOU-001",
+      "actual": 60.0,
+      "difference": 0.0,
+      "expected": 60.0
+    },
+    {
+      "sku": "MON-001",
+      "actual": 12.0,
+      "difference": 0.0,
+      "expected": 12.0
+    },
+    {
+      "sku": "HDP-001",
+      "actual": 15.0,
+      "difference": 0.0,
+      "expected": 15.0
+    },
+    {
+      "sku": "USB-001",
+      "actual": 9.0,
+      "difference": 0.0,
+      "expected": 9.0
+    },
+    {
+      "sku": "SSD-001",
+      "actual": 11.0,
+      "difference": 0.0,
+      "expected": 11.0
+    },
+    {
+      "sku": "RTR-001",
+      "actual": 10.0,
+      "difference": 0.0,
+      "expected": 10.0
+    },
+    {
+      "sku": "CBL-001",
+      "actual": 40.0,
+      "difference": 0.0,
+      "expected": 40.0
+    },
+    {
+      "sku": "KEY-002",
+      "actual": 7.0,
+      "difference": 0.0,
+      "expected": 7.0
+    }
+  ],
+  "status": "PASS"
+}

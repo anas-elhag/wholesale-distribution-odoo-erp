@@ -1,0 +1,38 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: ${WD_DB_PASSWORD:?Run python deployment/run.py init}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo -d postgres"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+    volumes:
+      - db-data:/var/lib/postgresql/data
+  odoo:
+    image: odoo:19.0
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      HOST: db
+      USER: odoo
+      PASSWORD: ${WD_DB_PASSWORD:?Run python deployment/run.py init}
+      WD_ADMIN_PASSWORD: ${WD_ADMIN_PASSWORD:?Run python deployment/run.py init}
+      ODOO_ADMIN_PASSWD: ${WD_MASTER_PASSWORD:?Run python deployment/run.py init}
+    ports:
+      - "127.0.0.1:${WD_PORT:-8069}:8069"
+    volumes:
+      - odoo-data:/var/lib/odoo
+      - ./configuration/odoo.conf:/etc/odoo/odoo.conf:ro
+      - ./data/import:/project/data/import:ro
+      - ./data/raw:/project/data/raw:ro
+      - ./data/cleaned:/project/data/cleaned:ro
+      - ./odoo:/project/odoo:ro
+      - ./reports/expected_stock_reconciliation.csv:/project/reports/expected_stock_reconciliation.csv:ro
+volumes:
+  db-data:
+  odoo-data:

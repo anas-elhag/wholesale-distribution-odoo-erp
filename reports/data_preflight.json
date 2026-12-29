@@ -1,0 +1,24 @@
+{
+  "raw_vendor_rows": 4,
+  "clean_vendor_rows": 3,
+  "raw_product_rows": 11,
+  "clean_product_rows": 10,
+  "issues": [
+    {
+      "row": 5,
+      "key": "V003",
+      "action": "Identical normalized duplicate removed"
+    },
+    {
+      "row": 12,
+      "key": "KEY-001",
+      "action": "Identical normalized duplicate removed"
+    }
+  ],
+  "result": "PASS: normalized source keys and vendor references validated",
+  "native_import_file_rows": {
+    "vendors": 3,
+    "products": 10,
+    "supplier_prices": 10
+  }
+}

@@ -1,0 +1,6 @@
+id,stage,issue,action,status,evidence
+ISS-001,Data preparation,Duplicate normalized product KEY-001,Remove identical duplicate,Resolved offline,reports/data_preflight.json
+ISS-002,Data preparation,Duplicate normalized vendor V003,Remove identical duplicate,Resolved offline,reports/data_preflight.json
+ISS-003,Data preparation,Inconsistent casing and whitespace,Normalize keys names and emails,Resolved offline,data/cleaned/
+ISS-004,Release review,Shared default credentials,Generate local secrets and exclude .env from Git,Corrected in package,deployment/run.py
+ISS-005,Acceptance,Native runtime verification outstanding,Execute release acceptance checks,Resolved — runtime PASS,reports/evidence/execution.json; reports/evidence/verification.json

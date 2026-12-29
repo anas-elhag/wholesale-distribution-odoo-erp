@@ -1,0 +1,860 @@
+{
+  "database": "wholesale_demo",
+  "odoo_version": "19.0-20261223",
+  "timestamp": "2026-12-29T07:32:17.140354+00:00",
+  "status": "PASS",
+  "tests": [
+    {
+      "id": "TC-P01",
+      "status": "PASS",
+      "actual": {
+        "vendor_count": 3,
+        "product_count": 10,
+        "pricelist_count": 10
+      },
+      "expected": "3 vendors, 10 products, 10 linked pricelists and matching opening quantities"
+    },
+    {
+      "id": "TC-P02",
+      "status": "PASS",
+      "actual": {
+        "raw_products": 11,
+        "raw_vendors": 4,
+        "clean_products": 10,
+        "clean_vendors": 3
+      },
+      "expected": "Duplicates detected and corrected; all references valid"
+    },
+    {
+      "id": "TC-P03",
+      "status": "PASS",
+      "actual": {
+        "LAP-001": 17.0,
+        "KEY-001": 45.0,
+        "MOU-001": 52.0
+      },
+      "expected": "17, 45 and 52 units respectively"
+    },
+    {
+      "id": "TC-P03-RFQ",
+      "status": "PASS",
+      "actual": {
+        "KEY-001": 45.0,
+        "MOU-001": 52.0,
+        "LAP-001": 17.0
+      },
+      "expected": {
+        "LAP-001": 17.0,
+        "KEY-001": 45.0,
+        "MOU-001": 52.0
+      }
+    },
+    {
+      "id": "TC-P04-PO",
+      "status": "PASS",
+      "actual": [
+        "purchase",
+        "purchase"
+      ],
+      "expected": "All POs confirmed"
+    },
+    {
+      "id": "TC-P04",
+      "status": "PASS",
+      "actual": {
+        "LAP-001": 0.0,
+        "KEY-001": 0.0,
+        "MOU-001": 0.0
+      },
+      "expected": "All three rules retained; no additional replenishment needed"
+    },
+    {
+      "id": "TC-P08-PRE",
+      "status": "PASS",
+      "actual": 0.0,
+      "expected": "0 before receipt (received-quantity billing)"
+    },
+    {
+      "id": "TC-P08",
+      "status": "PASS",
+      "actual": {
+        "first_receipt": "WH/IN/00002",
+        "backorder": [
+          "WH/IN/00003"
+        ],
+        "billable_qty": 12.0,
+        "on_hand": 15.0
+      },
+      "expected": "12 received / 5 open; 12 billable; stock 15"
+    },
+    {
+      "id": "TC-P05",
+      "status": "PASS",
+      "actual": {
+        "LAP-001": 20.0,
+        "KEY-001": 50.0,
+        "MOU-001": 60.0
+      },
+      "expected": "20, 50, 60 on hand"
+    },
+    {
+      "id": "TC-P06-P00002",
+      "status": "PASS",
+      "actual": {
+        "bill": "BILL/2026/12/0001",
+        "total": 1226.0,
+        "residual": 0.0,
+        "payment_state": "paid",
+        "payments": [
+          "PSIMC/2026/00001"
+        ]
+      },
+      "expected": "Posted vendor bill, linked cash payment, zero residual"
+    },
+    {
+      "id": "TC-P06-P00001",
+      "status": "PASS",
+      "actual": {
+        "bill": "BILL/2026/12/0002",
+        "total": 11050.0,
+        "residual": 0.0,
+        "payment_state": "paid",
+        "payments": [
+          "PSIMC/2026/00002"
+        ]
+      },
+      "expected": "Posted vendor bill, linked cash payment, zero residual"
+    },
+    {
+      "id": "TC-P10",
+      "status": "PASS",
+      "actual": {
+        "LAP-001": 0.0,
+        "KEY-001": 0.0,
+        "MOU-001": 0.0
+      },
+      "expected": "All three replenishment rules satisfied"
+    },
+    {
+      "id": "TC-P07",
+      "status": "PASS",
+      "actual": [
+        {
+          "sku": "LAP-001",
+          "opening": 3.0,
+          "receipts": 17.0,
+          "deliveries": 0,
+          "other_net": 0.0,
+          "calculated": 20.0,
+          "actual": 20.0,
+          "difference": 0.0
+        },
+        {
+          "sku": "KEY-001",
+          "opening": 5.0,
+          "receipts": 45.0,
+          "deliveries": 0,
+          "other_net": 0.0,
+          "calculated": 50.0,
+          "actual": 50.0,
+          "difference": 0.0
+        },
+        {
+          "sku": "MOU-001",
+          "opening": 8.0,
+          "receipts": 52.0,
+          "deliveries": 0,
+          "other_net": 0.0,
+          "calculated": 60.0,
+          "actual": 60.0,
+          "difference": 0.0
+        },
+        {
+          "sku": "MON-001",
+          "opening": 12.0,
+          "receipts": 0,
+          "deliveries": 0,
+          "other_net": 0.0,
+          "calculated": 12.0,
+          "actual": 12.0,
+          "difference": 0.0
+        },
+        {
+          "sku": "HDP-001",
+          "opening": 15.0,
+          "receipts": 0,
+          "deliveries": 0,
+          "other_net": 0.0,
+          "calculated": 15.0,
+          "actual": 15.0,
+          "difference": 0.0
+        },
+        {
+          "sku": "USB-001",
+          "opening": 9.0,
+          "receipts": 0,
+          "deliveries": 0,
+          "other_net": 0.0,
+          "calculated": 9.0,
+          "actual": 9.0,
+          "difference": 0.0
+        },
+        {
+          "sku": "SSD-001",
+          "opening": 11.0,
+          "receipts": 0,
+          "deliveries": 0,
+          "other_net": 0.0,
+          "calculated": 11.0,
+          "actual": 11.0,
+          "difference": 0.0
+        },
+        {
+          "sku": "RTR-001",
+          "opening": 10.0,
+          "receipts": 0,
+          "deliveries": 0,
+          "other_net": 0.0,
+          "calculated": 10.0,
+          "actual": 10.0,
+          "difference": 0.0
+        },
+        {
+          "sku": "CBL-001",
+          "opening": 40.0,
+          "receipts": 0,
+          "deliveries": 0,
+          "other_net": 0.0,
+          "calculated": 40.0,
+          "actual": 40.0,
+          "difference": 0.0
+        },
+        {
+          "sku": "KEY-002",
+          "opening": 7.0,
+          "receipts": 0,
+          "deliveries": 0,
+          "other_net": 0.0,
+          "calculated": 7.0,
+          "actual": 7.0,
+          "difference": 0.0
+        }
+      ],
+      "expected": "Every SKU reconciles to actual quants and agreed opening count"
+    },
+    {
+      "id": "TC-P07-PLAN",
+      "status": "PASS",
+      "actual": {
+        "LAP-001": 20.0,
+        "KEY-001": 50.0,
+        "MOU-001": 60.0,
+        "MON-001": 12.0,
+        "HDP-001": 15.0,
+        "USB-001": 9.0,
+        "SSD-001": 11.0,
+        "RTR-001": 10.0,
+        "CBL-001": 40.0,
+        "KEY-002": 7.0
+      },
+      "expected": "Closing quantities match acceptance baseline"
+    },
+    {
+      "id": "TC-P06-TOTAL",
+      "status": "PASS",
+      "actual": 12276.0,
+      "expected": "USD 12,276 total purchases"
+    }
+  ],
+  "rfq_snapshot": [
+    {
+      "number": "P00002",
+      "vendor": "Vertex Accessories Wholesale",
+      "state": "draft",
+      "total": 1226.0
+    },
+    {
+      "number": "P00001",
+      "vendor": "Northstar Computing Supply",
+      "state": "draft",
+      "total": 11050.0
+    }
+  ],
+  "stock_snapshots": [
+    {
+      "stage": "opening",
+      "sku": "LAP-001",
+      "on_hand": 3.0,
+      "forecast": 3.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "opening",
+      "sku": "KEY-001",
+      "on_hand": 5.0,
+      "forecast": 5.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "opening",
+      "sku": "MOU-001",
+      "on_hand": 8.0,
+      "forecast": 8.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "opening",
+      "sku": "MON-001",
+      "on_hand": 12.0,
+      "forecast": 12.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "opening",
+      "sku": "HDP-001",
+      "on_hand": 15.0,
+      "forecast": 15.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "opening",
+      "sku": "USB-001",
+      "on_hand": 9.0,
+      "forecast": 9.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "opening",
+      "sku": "SSD-001",
+      "on_hand": 11.0,
+      "forecast": 11.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "opening",
+      "sku": "RTR-001",
+      "on_hand": 10.0,
+      "forecast": 10.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "opening",
+      "sku": "CBL-001",
+      "on_hand": 40.0,
+      "forecast": 40.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "opening",
+      "sku": "KEY-002",
+      "on_hand": 7.0,
+      "forecast": 7.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "confirmed_po",
+      "sku": "LAP-001",
+      "on_hand": 3.0,
+      "forecast": 20.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "confirmed_po",
+      "sku": "KEY-001",
+      "on_hand": 5.0,
+      "forecast": 50.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "confirmed_po",
+      "sku": "MOU-001",
+      "on_hand": 8.0,
+      "forecast": 60.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "confirmed_po",
+      "sku": "MON-001",
+      "on_hand": 12.0,
+      "forecast": 12.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "confirmed_po",
+      "sku": "HDP-001",
+      "on_hand": 15.0,
+      "forecast": 15.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "confirmed_po",
+      "sku": "USB-001",
+      "on_hand": 9.0,
+      "forecast": 9.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "confirmed_po",
+      "sku": "SSD-001",
+      "on_hand": 11.0,
+      "forecast": 11.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "confirmed_po",
+      "sku": "RTR-001",
+      "on_hand": 10.0,
+      "forecast": 10.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "confirmed_po",
+      "sku": "CBL-001",
+      "on_hand": 40.0,
+      "forecast": 40.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "confirmed_po",
+      "sku": "KEY-002",
+      "on_hand": 7.0,
+      "forecast": 7.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "partial_laptop_receipt",
+      "sku": "LAP-001",
+      "on_hand": 15.0,
+      "forecast": 20.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "partial_laptop_receipt",
+      "sku": "KEY-001",
+      "on_hand": 5.0,
+      "forecast": 50.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "partial_laptop_receipt",
+      "sku": "MOU-001",
+      "on_hand": 8.0,
+      "forecast": 60.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "partial_laptop_receipt",
+      "sku": "MON-001",
+      "on_hand": 12.0,
+      "forecast": 12.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "partial_laptop_receipt",
+      "sku": "HDP-001",
+      "on_hand": 15.0,
+      "forecast": 15.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "partial_laptop_receipt",
+      "sku": "USB-001",
+      "on_hand": 9.0,
+      "forecast": 9.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "partial_laptop_receipt",
+      "sku": "SSD-001",
+      "on_hand": 11.0,
+      "forecast": 11.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "partial_laptop_receipt",
+      "sku": "RTR-001",
+      "on_hand": 10.0,
+      "forecast": 10.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "partial_laptop_receipt",
+      "sku": "CBL-001",
+      "on_hand": 40.0,
+      "forecast": 40.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "partial_laptop_receipt",
+      "sku": "KEY-002",
+      "on_hand": 7.0,
+      "forecast": 7.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "main_receipts_complete",
+      "sku": "LAP-001",
+      "on_hand": 20.0,
+      "forecast": 20.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "main_receipts_complete",
+      "sku": "KEY-001",
+      "on_hand": 50.0,
+      "forecast": 50.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "main_receipts_complete",
+      "sku": "MOU-001",
+      "on_hand": 60.0,
+      "forecast": 60.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "main_receipts_complete",
+      "sku": "MON-001",
+      "on_hand": 12.0,
+      "forecast": 12.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "main_receipts_complete",
+      "sku": "HDP-001",
+      "on_hand": 15.0,
+      "forecast": 15.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "main_receipts_complete",
+      "sku": "USB-001",
+      "on_hand": 9.0,
+      "forecast": 9.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "main_receipts_complete",
+      "sku": "SSD-001",
+      "on_hand": 11.0,
+      "forecast": 11.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "main_receipts_complete",
+      "sku": "RTR-001",
+      "on_hand": 10.0,
+      "forecast": 10.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "main_receipts_complete",
+      "sku": "CBL-001",
+      "on_hand": 40.0,
+      "forecast": 40.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "main_receipts_complete",
+      "sku": "KEY-002",
+      "on_hand": 7.0,
+      "forecast": 7.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "final",
+      "sku": "LAP-001",
+      "on_hand": 20.0,
+      "forecast": 20.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "final",
+      "sku": "KEY-001",
+      "on_hand": 50.0,
+      "forecast": 50.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "final",
+      "sku": "MOU-001",
+      "on_hand": 60.0,
+      "forecast": 60.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "final",
+      "sku": "MON-001",
+      "on_hand": 12.0,
+      "forecast": 12.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "final",
+      "sku": "HDP-001",
+      "on_hand": 15.0,
+      "forecast": 15.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "final",
+      "sku": "USB-001",
+      "on_hand": 9.0,
+      "forecast": 9.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "final",
+      "sku": "SSD-001",
+      "on_hand": 11.0,
+      "forecast": 11.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "final",
+      "sku": "RTR-001",
+      "on_hand": 10.0,
+      "forecast": 10.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "final",
+      "sku": "CBL-001",
+      "on_hand": 40.0,
+      "forecast": 40.0,
+      "reserved": 0.0
+    },
+    {
+      "stage": "final",
+      "sku": "KEY-002",
+      "on_hand": 7.0,
+      "forecast": 7.0,
+      "reserved": 0.0
+    }
+  ],
+  "reconciliation": [
+    {
+      "sku": "LAP-001",
+      "opening": 3.0,
+      "receipts": 17.0,
+      "deliveries": 0,
+      "other_net": 0.0,
+      "calculated": 20.0,
+      "actual": 20.0,
+      "difference": 0.0
+    },
+    {
+      "sku": "KEY-001",
+      "opening": 5.0,
+      "receipts": 45.0,
+      "deliveries": 0,
+      "other_net": 0.0,
+      "calculated": 50.0,
+      "actual": 50.0,
+      "difference": 0.0
+    },
+    {
+      "sku": "MOU-001",
+      "opening": 8.0,
+      "receipts": 52.0,
+      "deliveries": 0,
+      "other_net": 0.0,
+      "calculated": 60.0,
+      "actual": 60.0,
+      "difference": 0.0
+    },
+    {
+      "sku": "MON-001",
+      "opening": 12.0,
+      "receipts": 0,
+      "deliveries": 0,
+      "other_net": 0.0,
+      "calculated": 12.0,
+      "actual": 12.0,
+      "difference": 0.0
+    },
+    {
+      "sku": "HDP-001",
+      "opening": 15.0,
+      "receipts": 0,
+      "deliveries": 0,
+      "other_net": 0.0,
+      "calculated": 15.0,
+      "actual": 15.0,
+      "difference": 0.0
+    },
+    {
+      "sku": "USB-001",
+      "opening": 9.0,
+      "receipts": 0,
+      "deliveries": 0,
+      "other_net": 0.0,
+      "calculated": 9.0,
+      "actual": 9.0,
+      "difference": 0.0
+    },
+    {
+      "sku": "SSD-001",
+      "opening": 11.0,
+      "receipts": 0,
+      "deliveries": 0,
+      "other_net": 0.0,
+      "calculated": 11.0,
+      "actual": 11.0,
+      "difference": 0.0
+    },
+    {
+      "sku": "RTR-001",
+      "opening": 10.0,
+      "receipts": 0,
+      "deliveries": 0,
+      "other_net": 0.0,
+      "calculated": 10.0,
+      "actual": 10.0,
+      "difference": 0.0
+    },
+    {
+      "sku": "CBL-001",
+      "opening": 40.0,
+      "receipts": 0,
+      "deliveries": 0,
+      "other_net": 0.0,
+      "calculated": 40.0,
+      "actual": 40.0,
+      "difference": 0.0
+    },
+    {
+      "sku": "KEY-002",
+      "opening": 7.0,
+      "receipts": 0,
+      "deliveries": 0,
+      "other_net": 0.0,
+      "calculated": 7.0,
+      "actual": 7.0,
+      "difference": 0.0
+    }
+  ],
+  "purchase_orders": [
+    {
+      "id": 2,
+      "number": "P00002",
+      "vendor": "Vertex Accessories Wholesale",
+      "total": 1226.0,
+      "state": "purchase",
+      "receipt_refs": [
+        "WH/IN/00001"
+      ],
+      "bills": [
+        {
+          "id": 1,
+          "name": "BILL/2026/12/0001",
+          "total": 1226.0,
+          "residual": 0.0,
+          "payment_state": "paid"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "number": "P00001",
+      "vendor": "Northstar Computing Supply",
+      "total": 11050.0,
+      "state": "purchase",
+      "receipt_refs": [
+        "WH/IN/00003",
+        "WH/IN/00002"
+      ],
+      "bills": [
+        {
+          "id": 3,
+          "name": "BILL/2026/12/0002",
+          "total": 11050.0,
+          "residual": 0.0,
+          "payment_state": "paid"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "sku": "LAP-001",
+      "name": "Laptop",
+      "qty_available": 20.0,
+      "cost": 650.0,
+      "vendor": "Northstar Computing Supply"
+    },
+    {
+      "id": 2,
+      "sku": "KEY-001",
+      "name": "Keyboard",
+      "qty_available": 50.0,
+      "cost": 18.0,
+      "vendor": "Vertex Accessories Wholesale"
+    },
+    {
+      "id": 3,
+      "sku": "MOU-001",
+      "name": "Mouse",
+      "qty_available": 60.0,
+      "cost": 8.0,
+      "vendor": "Vertex Accessories Wholesale"
+    },
+    {
+      "id": 4,
+      "sku": "MON-001",
+      "name": "Monitor",
+      "qty_available": 12.0,
+      "cost": 110.0,
+      "vendor": "Northstar Computing Supply"
+    },
+    {
+      "id": 5,
+      "sku": "HDP-001",
+      "name": "Headphones",
+      "qty_available": 15.0,
+      "cost": 24.0,
+      "vendor": "Vertex Accessories Wholesale"
+    },
+    {
+      "id": 6,
+      "sku": "USB-001",
+      "name": "USB-C Hub",
+      "qty_available": 9.0,
+      "cost": 21.0,
+      "vendor": "Vertex Accessories Wholesale"
+    },
+    {
+      "id": 7,
+      "sku": "SSD-001",
+      "name": "External SSD",
+      "qty_available": 11.0,
+      "cost": 55.0,
+      "vendor": "Northstar Computing Supply"
+    },
+    {
+      "id": 8,
+      "sku": "RTR-001",
+      "name": "Wi-Fi Router",
+      "qty_available": 10.0,
+      "cost": 32.0,
+      "vendor": "Harbor Network Trading"
+    },
+    {
+      "id": 9,
+      "sku": "CBL-001",
+      "name": "Ethernet Cable",
+      "qty_available": 40.0,
+      "cost": 3.0,
+      "vendor": "Harbor Network Trading"
+    },
+    {
+      "id": 10,
+      "sku": "KEY-002",
+      "name": "Compact Keyboard",
+      "qty_available": 7.0,
+      "cost": 18.0,
+      "vendor": "Vertex Accessories Wholesale"
+    }
+  ]
+}

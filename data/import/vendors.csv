@@ -1,0 +1,4 @@
+id,name,ref,email,is_company
+__import__.wd_v001,Northstar Computing Supply,V001,orders@northstar.example,True
+__import__.wd_v002,Vertex Accessories Wholesale,V002,orders@vertex.example,True
+__import__.wd_v003,Harbor Network Trading,V003,orders@harbor.example,True

@@ -1,4 +1,5 @@
 # Wholesale Distribution Company
+
 ## Procurement & Inventory Implementation
 
 **Odoo 19 Community | December 2026**
@@ -8,6 +9,8 @@
 This project shows how Odoo ERP can help a wholesale electronics company manage purchases, inventory, vendor bills, and payments in one system.
 
 The company and its data are fictional, but the system was set up, run, and tested in a real local Odoo environment. All payments are simulated.
+
+The demo data and transactions were created in Odoo using Python scripts, then reviewed through the Odoo interface.
 
 ## Business Problem
 
@@ -43,11 +46,11 @@ Payment
 
 The reordering rules use minimum and maximum stock levels to help decide how much to buy.
 
-| Product | Opening Stock | Min | Max | Purchased | Final Stock |
-|---|---:|---:|---:|---:|---:|
-| Laptop | 3 | 5 | 20 | 17 | 20 |
-| Keyboard | 5 | 10 | 50 | 45 | 50 |
-| Mouse | 8 | 15 | 60 | 52 | 60 |
+| Product  | Opening Stock | Min | Max | Purchased | Final Stock |
+| -------- | ------------: | --: | --: | --------: | ----------: |
+| Laptop   |             3 |   5 |  20 |        17 |          20 |
+| Keyboard |             5 |  10 |  50 |        45 |          50 |
+| Mouse    |             8 |  15 |  60 |        52 |          60 |
 
 The stock levels of the other seven products did not change.
 
@@ -55,19 +58,19 @@ The stock levels of the other seven products did not change.
 
 The project was run and tested on 29 December 2026 using Odoo `19.0-20261223`.
 
-| Result | Actual |
-|---|---:|
-| Execution tests passed | 15/15 |
-| Final verification checks passed | 8/8 |
-| Confirmed purchase orders | 2 |
-| Completed receipts | 3 |
-| Paid vendor bills | 2 |
-| Units purchased | 114 |
-| Total purchase amount (USD) | $12,276 |
-| Final stock quantity | 234 |
-| Final stock value (USD) | $17,420 |
-| Unpaid balance on tested bills | $0 |
-| Products with matching stock balances | 10/10 |
+| Result                                |  Actual |
+| ------------------------------------- | ------: |
+| Execution tests passed                |   15/15 |
+| Final verification checks passed      |     8/8 |
+| Confirmed purchase orders             |       2 |
+| Completed receipts                    |       3 |
+| Paid vendor bills                     |       2 |
+| Units purchased                       |     114 |
+| Total purchase amount (USD)           | $12,276 |
+| Final stock quantity                  |     234 |
+| Final stock value (USD)               | $17,420 |
+| Unpaid balance on tested bills        |      $0 |
+| Products with matching stock balances |   10/10 |
 
 All recorded automated tests passed. An independent user training session and formal User Acceptance Testing (UAT) sign-off were not performed.
 
@@ -87,16 +90,16 @@ See the [acceptance report](reports/acceptance.md), [execution results](reports/
 
 ## Project Documentation
 
-| Document | Files |
-|---|---|
-| Project Documentation | [PDF](docs/Project_Documentation.pdf) · [Word](docs/Project_Documentation.docx) |
-| Business Process Maps | [AS-IS](process-maps/AS_IS.svg) · [TO-BE](process-maps/TO_BE.svg) |
-| Product and Supplier Data | [Excel](data/Master_Data.xlsx) |
-| Functional Test Cases | [Excel](testing/Functional_Test_Cases.xlsx) · [CSV](testing/test_catalog.csv) |
-| End-User Manual | [PDF](user-manual/End_User_Manual.pdf) · [Word](user-manual/End_User_Manual.docx) |
-| Data Validation | [JSON](reports/data_preflight.json) |
-| Issue Log | [CSV](reports/issue_log.csv) |
-| Release Status | [Report](reports/release_status.md) |
+| Document                  | Files                                                                             |
+| ------------------------- | --------------------------------------------------------------------------------- |
+| Project Documentation     | [PDF](docs/Project_Documentation.pdf) · [Word](docs/Project_Documentation.docx)   |
+| Business Process Maps     | [AS-IS](process-maps/AS_IS.svg) · [TO-BE](process-maps/TO_BE.svg)                 |
+| Product and Supplier Data | [Excel](data/Master_Data.xlsx)                                                    |
+| Functional Test Cases     | [Excel](testing/Functional_Test_Cases.xlsx) · [CSV](testing/test_catalog.csv)     |
+| End-User Manual           | [PDF](user-manual/End_User_Manual.pdf) · [Word](user-manual/End_User_Manual.docx) |
+| Data Validation           | [JSON](reports/data_preflight.json)                                               |
+| Issue Log                 | [CSV](reports/issue_log.csv)                                                      |
+| Release Status            | [Report](reports/release_status.md)                                               |
 
 ## Tools and Technologies
 
